@@ -2,7 +2,7 @@
 
 A curated list of MCP servers, command-line tools, self-hosted trackers and agent skills for Generative Engine Optimization (GEO): making a site readable by AI crawlers and measuring whether AI answers mention or cite it.
 
-Checked 2026-12-01. Each entry repeats only what the tool's own README or official docs say. Paid accounts and API keys are listed when the docs name them.
+Checked 2026-12-03. Each entry repeats only what the tool's own README or official docs say. Paid accounts and API keys are listed when the docs name them.
 
 ## Contents
 
@@ -61,6 +61,7 @@ Checked 2026-12-01. Each entry repeats only what the tool's own README or offici
 
 ## Agent skills
 
+- [Akii: SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) - Free Claude Code plugin with skills for crawlability audits, AI search visibility estimates, and structured data. MIT.
 - [claude-skill-seo-geo-optimizer](https://github.com/199-biotechnologies/claude-skill-seo-geo-optimizer) - Claude skill with standard-library Python scripts that audit HTML, Markdown or JSX for SEO, GEO and AEO and write JSON, Markdown or HTML reports. MIT.
 - [get-cited-by-ai](https://github.com/hamrou/get-cited-by-ai) - Claude Code skill with Python scripts that audits AI crawler access and the word count a page shows without JavaScript, runs a prompt panel against seven engine APIs with your keys, and compares before and after. Asks before any billed call. MIT.
 - [seo-geo-optimizer](https://github.com/Aryanpanwar10005/seo-geo-optimizer) - Prompt-based skill for Claude Code, Codex, Cursor and Copilot that walks through a 14-phase SEO and GEO workflow and stops for approval before every change. MIT.
