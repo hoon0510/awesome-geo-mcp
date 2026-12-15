@@ -39,7 +39,7 @@ Checked 2026-12-15. Each entry repeats only what the tool's own README or offici
 - [GEO Analyzer MCP](https://github.com/clance1/geo-analyzer-mcp) - Self-hosted server (stdio or HTTP) that audits a page for 16 AI user agents with WAF detection and tracks visibility and sentiment across ChatGPT, Claude and Gemini, with history in SQLite. The page audit needs no key; tracking uses your provider keys. MIT.
 - [Intrix GEO MCP](https://intrix.kr/claude-connector) - Remote server (streamable HTTP, `https://intrix.kr/api/mcp`, OAuth) that hands the improvement tasks found by Intrix's repeated AI-answer measurement to Claude or ChatGPT, then records the finished work for re-measurement. Requires an Intrix account. Plugin: [intrix-claude-plugin](https://github.com/intrix-geo/intrix-claude-plugin). See [Disclosure](#disclosure).
 - [MaxAEO AI Visibility MCP](https://github.com/maxaeo/maxaeo-ai-visibility-mcp) - Remote server that asks ChatGPT, Perplexity, Gemini, Claude, Copilot, Grok, Google AI Mode or AI Overviews a question and returns the full answer with its cited sources. Requires a MaxAEO account; paid per answer after free credits. MIT.
-- [SEO MCP](https://github.com/CancelYourSaas/seo-mcp) - Local MCP server for Google Search Console, GA4, Bing Webmaster and IndexNow, with site crawling plus AI-readiness and AI-visibility checks across ChatGPT, Claude and Perplexity. MIT.
+- [SEO MCP](https://github.com/CancelYourSaas/seo-mcp) - Local MCP server for Google Search Console, GA4, Bing Webmaster and IndexNow, plus site crawling, AI-readiness and AI-visibility checks across ChatGPT, Claude and Perplexity. MIT.
 
 ### Search Console and llms.txt
 
